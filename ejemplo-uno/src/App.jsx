@@ -1,13 +1,15 @@
 import React from "react";
 import "./App.css";
 
+
 // Header
 function Header() {
   return (
-    <header>
-      <h1>Cristiano Ronaldo (CR7)</h1>
-      <p>Disciplina, talento y mentalidad ganadora</p>
-    </header>
+    <>
+    <header>CRISTIANO RONALDO</header>
+   </>
+
+
   );
 }
 
@@ -24,6 +26,7 @@ function Navbar() {
     </nav>
   );
 }
+
 
 // Main
 function Main() {

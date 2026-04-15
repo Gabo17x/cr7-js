@@ -1,0 +1,8 @@
+.navbar{
+    background-color: rgb(160, 153, 233);
+    padding: 20px;
+    display: flex;
+    gap: 18px;
+    text-align: center;
+
+}
